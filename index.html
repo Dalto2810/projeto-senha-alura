@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de senha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="caixa">
+        <h1>Gerador de senha</h1>
+        <p class="aviso">Escolha as opções e a senha aparece embaixo.</p>
+
+        <div class="bloco">
+            <p>Quantidade de caracteres</p>
+            <button class="parametro-senha__botao">-</button>
+            <span class="parametro-senha__texto">12</span>
+            <button class="parametro-senha__botao">+</button>
+        </div>
+
+        <div class="bloco opcoes">
+            <p>O que vai na senha?</p>
+
+            <label>
+                <input type="checkbox" class="checkbox" checked>
+                Letra grande
+            </label>
+            <br>
+
+            <label>
+                <input type="checkbox" class="checkbox" checked>
+                Letra pequena
+            </label>
+            <br>
+
+            <label>
+                <input type="checkbox" class="checkbox" checked>
+                Número
+            </label>
+            <br>
+
+            <label>
+                <input type="checkbox" class="checkbox">
+                Símbolo
+            </label>
+        </div>
+
+        <div class="bloco">
+            <p>Força da senha</p>
+            <div class="barra-fundo">
+                <div class="forca fraca"></div>
+            </div>
+            <div class="nomes">
+                <span>fraca</span>
+                <span>média</span>
+                <span>forte</span>
+            </div>
+        </div>
+
+        <div class="resultado-container">
+            <p>Senha gerada:</p>
+            <input type="text" id="campo-senha" readonly>
+            <p class="texto-tempo">Tempo para quebrar: <span class="entropia"></span> dias</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

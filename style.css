@@ -1,0 +1,133 @@
+body {
+    background: #f7f2dc;
+    font-family: Arial, sans-serif;
+    color: #222;
+    margin: 0;
+    padding-top: 35px;
+}
+
+.caixa {
+    background: white;
+    width: 430px;
+    margin: auto;
+    padding: 18px;
+    border: 3px solid #c9b66d;
+    box-shadow: 8px 8px 0 #e4d48e;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: left;
+    color: #665000;
+    margin-bottom: 5px;
+}
+
+.aviso {
+    background-color: #fff4a3;
+    padding: 8px;
+    border: 1px solid #d4bd38;
+}
+
+.bloco {
+    background: #fdf8cf;
+    padding: 12px;
+    margin-top: 15px;
+    border: 1px solid #d8c76a;
+}
+
+.bloco p {
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.parametro-senha__botao {
+    background-color: #e7dc93;
+    border: 2px solid #8f7d22;
+    padding: 6px 16px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.parametro-senha__botao:hover {
+    background-color: #d4c56f;
+}
+
+.parametro-senha__texto {
+    font-size: 22px;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.opcoes label {
+    line-height: 32px;
+}
+
+.checkbox {
+    width: 17px;
+    height: 17px;
+}
+
+.barra-fundo {
+    width: 100%;
+    height: 24px;
+    background: #ddd;
+    border: 1px solid #777;
+}
+
+.forca {
+    height: 24px;
+}
+
+.fraca {
+    width: 30%;
+    background: #ff7777;
+}
+
+.media {
+    width: 60%;
+    background: #ffe45c;
+}
+
+.forte {
+    width: 100%;
+    background: #85dd85;
+}
+
+.nomes {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.resultado-container {
+    margin-top: 20px;
+    background: #eeeeee;
+    padding: 12px;
+    border: 1px dashed #777;
+}
+
+#campo-senha {
+    width: 95%;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid #999;
+    background: #fff;
+    color: #111;
+    font-family: Courier New, monospace;
+}
+
+.texto-tempo {
+    font-size: 14px;
+}
+
+.entropia {
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    .caixa {
+        width: 86%;
+    }
+}
